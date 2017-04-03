@@ -1,1 +1,3 @@
-Welcome to the ork-core wiki!
+# Traits
+
+* [[ConfigurableTrait]]

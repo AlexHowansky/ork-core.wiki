@@ -1,0 +1,3 @@
+Traits
+
+* [[ConfigurableTrait|ConfigurableTrait]]

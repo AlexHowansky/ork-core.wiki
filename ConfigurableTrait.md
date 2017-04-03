@@ -41,7 +41,7 @@ $foo = new \Foo('/path/to/config.json');
 ```php
 $foo = new \Foo();
 $foo->setConfig('foo', 'thing');
-$foo->setCOnfig('bar', 'some other thing');
+$foo->setConfig('bar', 'some other thing');
 ```
 
 ### Explicitly via array

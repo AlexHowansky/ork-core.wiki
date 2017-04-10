@@ -2,6 +2,6 @@
 
 `\Ork\Core` contains core bits of the Ork toolset.
 
-# Traits
+## Traits
 
 * [[ConfigurableTrait]]

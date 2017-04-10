@@ -2,14 +2,14 @@
 
 `\Ork\Core\ConfigurableTrait` provides a convention for defining and supplying configuration parameters to objects.
 
-* [Defining an object's configuration](#defining-an-object's-configuration)
-* [Setting at object's configuration](#setting-at-object's-configuration)
+* [Defining an object's configuration](#defining-an-objects-configuration)
+* [Setting at object's configuration](#setting-at-objects-configuration)
   * [Implicitly via constructor with array](#implicitly-via-constructor-with-array)
   * [Implicitly via constructor with JSON file](#implicitly-via-constructor-with-JSON-file)
   * [Explicitly with single element](#explicitly-with-single-element)
   * [Explicitly with multiple elements](#explicitly-with-multiple-elements)
   * [Explicitly with JSON file](#explicitly-with-JSON-file)
-* [Getting an object's configuration](#getting-an-object's-configuration)
+* [Getting an object's configuration](#getting-an-objects-configuration)
   * [Getting a single configuration value](#getting-a-single-configuration-value)
   * [Getting all the configuration values](#getting-all-the-configuration-values)
 * [Setter Filtering](#setter-filtering)
